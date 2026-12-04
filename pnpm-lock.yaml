@@ -21,8 +21,8 @@ importers:
         specifier: ^6.2.1
         version: 6.2.1
       '@ipld/dag-cbor':
-        specifier: ^9.2.2
-        version: 9.2.5
+        specifier: ^11.0.0
+        version: 11.0.0
       chalk:
         specifier: ^5.6.2
         version: 5.6.2
@@ -70,8 +70,8 @@ importers:
         specifier: ^6.2.1
         version: 6.2.1
       '@ipld/dag-cbor':
-        specifier: ^9.2.2
-        version: 9.2.5
+        specifier: ^11.0.0
+        version: 11.0.0
       '@lucide/svelte':
         specifier: ^0.575.0
         version: 0.575.0(svelte@5.59.1)
@@ -377,10 +377,6 @@ packages:
 
   '@ipld/dag-cbor@11.0.0':
     resolution: {integrity: sha512-acQ7PkMIvGvEiMr+Fksl1sLgJKXrTiaKWAEmH1OJZKXwPGttuX5W1evOmH89jyF57yzE7/UqGM/pT05bB3348w==}
-
-  '@ipld/dag-cbor@9.2.5':
-    resolution: {integrity: sha512-84wSr4jv30biui7endhobYhXBQzQE4c/wdoWlFrKcfiwH+ofaPg8fwsM8okX9cOzkkrsAsNdDyH3ou+kiLquwQ==}
-    engines: {node: '>=16.0.0', npm: '>=7.0.0'}
 
   '@isaacs/fs-minipass@4.0.1':
     resolution: {integrity: sha512-wgm9Ehl2jpeqP3zw/7mo3kRHFp5MEDhqAdwy1fTGkHAwnkGOVsgpvQhL8B5n1qlb01jV3n/bI0ZfZp5lWA1k4w==}
@@ -900,10 +896,6 @@ packages:
   cac@6.7.14:
     resolution: {integrity: sha512-b6Ilus+c3RrdDk+JhLKUAQfzzgLEPy6wcXqS7f/xe1EETvsDP6GORG7SFuOs6cID5YkqchW/LXZbX5bc8j7ZcQ==}
     engines: {node: '>=8'}
-
-  cborg@4.5.8:
-    resolution: {integrity: sha512-6/viltD51JklRhq4L7jC3zgy6gryuG5xfZ3kzpE+PravtyeQLeQmCYLREhQH7pWENg5pY4Yu/XCd6a7dKScVlw==}
-    hasBin: true
 
   cborg@7.0.0:
     resolution: {integrity: sha512-YYXJ+ozY26INm46oz2P+iOww/LhrfgPz2CuHaskDcitt0rKyh6LlWhNCfMlxxcdD+k7m0TspkRvcPPXAGYzZ8w==}
@@ -1868,11 +1860,6 @@ snapshots:
       cborg: 7.0.0
       multiformats: 14.0.7
 
-  '@ipld/dag-cbor@9.2.5':
-    dependencies:
-      cborg: 4.5.8
-      multiformats: 13.4.2
-
   '@isaacs/fs-minipass@4.0.1':
     dependencies:
       minipass: 7.1.3
@@ -2249,8 +2236,6 @@ snapshots:
       load-tsconfig: 0.2.5
 
   cac@6.7.14: {}
-
-  cborg@4.5.8: {}
 
   cborg@7.0.0: {}
 
