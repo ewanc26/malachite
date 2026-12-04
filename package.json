@@ -40,7 +40,7 @@
     "@atproto/api": "^0.32.2",
     "@atproto/common-web": "^0.5.17",
     "@ewanc26/tid": "workspace:^",
-    "@ipld/car": "^5.4.7",
+    "@ipld/car": "^6.2.1",
     "@ipld/dag-cbor": "^9.2.2",
     "chalk": "^5.6.2",
     "multiformats": "^13.3.1",
