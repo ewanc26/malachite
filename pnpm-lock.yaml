@@ -18,8 +18,8 @@ importers:
         specifier: workspace:^
         version: link:packages/tid
       '@ipld/car':
-        specifier: ^5.4.7
-        version: 5.5.0
+        specifier: ^6.2.1
+        version: 6.2.1
       '@ipld/dag-cbor':
         specifier: ^9.2.2
         version: 9.2.5
@@ -67,8 +67,8 @@ importers:
         specifier: ^0.5.15
         version: 0.5.19
       '@ipld/car':
-        specifier: ^5.4.7
-        version: 5.5.0
+        specifier: ^6.2.1
+        version: 6.2.1
       '@ipld/dag-cbor':
         specifier: ^9.2.2
         version: 9.2.5
@@ -371,12 +371,12 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@ipld/car@5.5.0':
-    resolution: {integrity: sha512-090gynRARjtSW4KsHmq7M9MoLxd0WuqF7LHwHVN6LIuY7U3OBIpiubi/H0RW2Vwfn4cSb2xjZYnp+bqBypF2ig==}
+  '@ipld/car@6.2.1':
+    resolution: {integrity: sha512-F6vrUrVeAHNdWC53d5T0ZtzUcM7gQa+9sQZ1MiY71jlz1Af8hK+iqsu4qdLFqDIGnyI+MdMnTX0LOJf6thkWGw==}
     engines: {node: '>=16.0.0', npm: '>=7.0.0'}
 
-  '@ipld/dag-cbor@10.0.2':
-    resolution: {integrity: sha512-1eCD4YMTlkx5i36oQUmeAojLS/wu+XCd1Gs31BA0afk0TaVkhnyMofIAT/pi0wV3HS3/G7QSN/1NibhiksMyZQ==}
+  '@ipld/dag-cbor@11.0.0':
+    resolution: {integrity: sha512-acQ7PkMIvGvEiMr+Fksl1sLgJKXrTiaKWAEmH1OJZKXwPGttuX5W1evOmH89jyF57yzE7/UqGM/pT05bB3348w==}
 
   '@ipld/dag-cbor@9.2.5':
     resolution: {integrity: sha512-84wSr4jv30biui7endhobYhXBQzQE4c/wdoWlFrKcfiwH+ofaPg8fwsM8okX9cOzkkrsAsNdDyH3ou+kiLquwQ==}
@@ -903,10 +903,6 @@ packages:
 
   cborg@4.5.8:
     resolution: {integrity: sha512-6/viltD51JklRhq4L7jC3zgy6gryuG5xfZ3kzpE+PravtyeQLeQmCYLREhQH7pWENg5pY4Yu/XCd6a7dKScVlw==}
-    hasBin: true
-
-  cborg@6.2.1:
-    resolution: {integrity: sha512-DwiF3Jd5RW6kJuTQMzQb/sdZD03utp15EcQNOMTvE/ZYCdDPzETsGOY5lj8imKxbsEuYvOzcMSiKLiT4C2/2Lw==}
     hasBin: true
 
   cborg@7.0.0:
@@ -1856,16 +1852,16 @@ snapshots:
   '@esbuild/win32-x64@0.27.7':
     optional: true
 
-  '@ipld/car@5.5.0':
+  '@ipld/car@6.2.1':
     dependencies:
-      '@ipld/dag-cbor': 10.0.2
+      '@ipld/dag-cbor': 11.0.0
       cborg: 7.0.0
       multiformats: 14.0.7
       varint: 6.0.0
 
-  '@ipld/dag-cbor@10.0.2':
+  '@ipld/dag-cbor@11.0.0':
     dependencies:
-      cborg: 6.2.1
+      cborg: 7.0.0
       multiformats: 14.0.7
 
   '@ipld/dag-cbor@9.2.5':
@@ -2251,8 +2247,6 @@ snapshots:
   cac@6.7.14: {}
 
   cborg@4.5.8: {}
-
-  cborg@6.2.1: {}
 
   cborg@7.0.0: {}
 
