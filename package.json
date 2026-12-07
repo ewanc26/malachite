@@ -37,7 +37,7 @@
   "author": "Ewan Croft",
   "license": "AGPL-3.0-only",
   "dependencies": {
-    "@atproto/api": "^0.32.2",
+    "@atproto/api": "^0.32.9",
     "@atproto/common-web": "^0.5.17",
     "@ewanc26/tid": "workspace:^",
     "@ipld/car": "^6.2.1",

@@ -15,7 +15,7 @@
 		"format": "prettier --write ."
 	},
 	"dependencies": {
-		"@atproto/api": "^0.32.2",
+		"@atproto/api": "^0.32.9",
 		"@atproto/common-web": "^0.5.17",
 		"@atproto/oauth-client-browser": "^0.5.15",
 		"@ipld/car": "^6.2.1",
