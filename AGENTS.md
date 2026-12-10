@@ -21,7 +21,7 @@ Malachite is a tool to import your Last.fm and Spotify listening history to the 
 <!-- allowed-agents -->
 ## Allowed agents
 
-Only **Claude** (Anthropic) and **Mistral** (Mistral AI) may be used as coding agents in this repository. This rule supersedes any earlier agent-attribution guidance in this file.
+Only **Claude** (Anthropic) and **Mistral** (Mistral AI) may be used as coding agents in this repository. This rule supersedes any earlier agent-attribution guidance in this file. This limit keeps the repository's contributor list clean: every agent credited in a commit trailer appears as a contributor. It governs commit metadata only, so outside contributors may use any tool, as long as their commits credit only the agents listed here.
 
 - Agent-assisted commits must credit only one of those agents:
   - `Co-Authored-By: Claude <noreply@anthropic.com>`
