@@ -30,6 +30,7 @@ import {
   ImportState,
 } from '../utils/import-state.js';
 import { formatLocaleNumber } from '../utils/platform.js';
+import { maybeShowSupportHint } from './support-notice.js';
 
 /**
  * Show help message
@@ -406,6 +407,7 @@ async function runInteractiveMode(): Promise<CommandLineArgs> {
 export async function runCLI(): Promise<void> {
   try {
     registerKillswitch();
+    maybeShowSupportHint({ interactive: Boolean(process.stdin.isTTY && process.stdout.isTTY) });
     let args = parseCommandLineArgs();
     
     // Check if running with no arguments (interactive mode)
