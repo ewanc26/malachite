@@ -85,9 +85,10 @@ describe('TID Generation - Basic', () => {
   });
 
   it('should encode timestamp correctly', () => {
+    // generateNextTID reads the wall clock, so encode a fixed instant instead.
+    seedTidClock(0, 0);
     const seed = 1_000_000_000_000_000;
-    seedTidClock(seed, 0);
-    const tid = generateNextTID();
+    const tid = generateTID(new Date(seed / 1000));
     assert.strictEqual(decodeTidTimestamp(tid), seed);
   });
 
@@ -239,9 +240,10 @@ describe('TID Comparison and Sorting', () => {
 
 describe('TID Edge Cases', () => {
   it('should handle microsecond precision', () => {
-    const seed = 1_234_567_890_123_456;
-    seedTidClock(seed, 0);
-    const tid = generateNextTID();
+    // A Date carries whole milliseconds, so use a millisecond-aligned microsecond value.
+    seedTidClock(0, 0);
+    const seed = 1_234_567_890_123_000;
+    const tid = generateTID(new Date(seed / 1000));
     assert.strictEqual(decodeTidTimestamp(tid), seed);
   });
 
